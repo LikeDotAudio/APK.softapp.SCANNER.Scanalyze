@@ -12,4 +12,4 @@ Is `SCANNER.Scanalyze` deployed? Written by `.apk.scripts/smoke.py` from the mod
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/SCANNER.Scanalyze`
 
-<!-- smoke:sig 545b77f6758c since 2026-10-30 12:51 EDT -->
+<!-- smoke:sig c8baad28f243 since 2026-10-30 12:51 EDT -->
