@@ -1,5 +1,7 @@
 # 🔭 SCANNER.Scanalyze
 
+**Wiki:** [Documentation/README.md](Documentation/README.md) — principles, architecture, delivery.
+
 The **Scanalyze** screen of [SCANALYZER.Like.audio](../README.md), described as one
 window of the APK.audio OS. This repository holds no code: it is one file,
 `display.json`, that names the screen and points at the Scanalyzer build which draws it.
