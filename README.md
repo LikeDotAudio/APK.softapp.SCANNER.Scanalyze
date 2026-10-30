@@ -45,8 +45,8 @@ parent frame, handled by `APK:OS/Scanalyzer/hand-off/scanalyzer-hand-off.js`, wh
 The window in the OS menu comes from `APK:OS/Scanalyzer Scan/display.json`: same id,
 name, icon, group and `app`. `list_displays()` in
 `APK:PODS/POD.THIN/WEB.OsApi/SRC/server.py` reads only `APK:OS/*`. The Softapps walker
-(`walk_project()`) stops at `SCANALYZER.Like.audio`, because its `main.py` marks it as an
-application, so it never reaches this folder. No reader in the tree loads this repository's
+(`walk_project()`) stops at `SCANALYZER.Like.audio`, because its `display.json` names an
+`entry` (`Web_Front/desktop.py`) that marks it as an application, so it never reaches this folder. No reader in the tree loads this repository's
 `display.json` today; it is a description of the screen, kept next to the suite.
 
 ## The manifest

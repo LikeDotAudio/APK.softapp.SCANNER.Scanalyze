@@ -26,7 +26,7 @@ The screen is its own repository, registered as a submodule in
 
 - **Nothing reads this `display.json`.** `list_displays()` in `WEB.OsApi/SRC/server.py` reads
   only the OS folder, and `walk_project()` stops at `SCANALYZER.Like.audio` because its
-  `main.py` marks it as an application. The window the OS draws comes from
+  `display.json` names an `entry` (`Web_Front/desktop.py`) that marks it as an application. The window the OS draws comes from
   `OS/Scanalyzer Scan/display.json`, a second copy that has drifted: it lacks `arraysIn`,
   `dataOut` and `dataChannels` and carries a different `description`. Which copy is the
   source is an open owner decision.
