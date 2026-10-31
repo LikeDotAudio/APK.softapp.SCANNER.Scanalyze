@@ -25,5 +25,5 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 
 ## Findings
 1. **Good — clean retirement.** `README.md` names the successor window (`PODS/POD.THIN/OS/Scanalyzer Scan/display.json`) and code (`Web_Front/src/components/ScanalyzeTab/ScanalyzeTab.tsx`) and the last commit with content; the GitHub repo is kept, matching the "nested repos stay submodules" rule.
-2. **PR-04 / CC-06 (SDK/contracts audit): the generated wiki pages are stale** after the README was rewritten for the retirement (`wiki.py --check`: 3 pages). Waiting on the coordinator's `.apk.scripts/wiki.py` run (agents do not run it); nothing to edit by hand — the pages are generated.
+2. **Delivered — PR-04 / CC-06 (SDK/contracts audit): generated wiki regenerated** (`6b581d3`); `wiki.py --check` passes.
 3. Nothing else to report: the repository meets the standard for a retired pointer.
