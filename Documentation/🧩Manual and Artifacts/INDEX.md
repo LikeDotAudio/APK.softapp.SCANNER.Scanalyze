@@ -7,6 +7,6 @@ How to use it and how it is built.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — SCANNER.Scanalyze |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — SCANNER.Scanalyze (retired) |
 | [SMOKE.md](SMOKE.md) | Smoke test — SCANNER.Scanalyze |
 <!-- /wiki:index -->
