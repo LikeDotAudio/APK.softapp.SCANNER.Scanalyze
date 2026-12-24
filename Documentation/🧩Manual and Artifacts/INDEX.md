@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — SCANNER.Scanalyze (retired) |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.SCANNER.Scanalyze — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — SCANNER.Scanalyze |
 <!-- /wiki:index -->
