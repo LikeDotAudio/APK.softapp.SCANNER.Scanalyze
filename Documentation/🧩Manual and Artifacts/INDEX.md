@@ -9,5 +9,6 @@ How to use it and how it is built.
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — SCANNER.Scanalyze (retired) |
 | [INTERFACES.md](INTERFACES.md) | APK.softapp.SCANNER.Scanalyze — interfaces and deployment |
+| [MANUAL.md](MANUAL.md) | SCANNER.Scanalyze user manual |
 | [SMOKE.md](SMOKE.md) | Smoke test — SCANNER.Scanalyze |
 <!-- /wiki:index -->
