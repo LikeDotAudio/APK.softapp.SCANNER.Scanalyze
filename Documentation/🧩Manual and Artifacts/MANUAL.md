@@ -1,7 +1,7 @@
 # SCANNER.Scanalyze user manual
 
 ## Purpose
-This repository is a pointer. It once held a manifest for the **Scanalyze** screen. The manifest was retired.
+This repository is a pointer. It once held a manifest for the **Scanalyze** screen. The project retired the manifest.
 The screen is now the **Scanalyze** tab of the Scanalyzer application.
 
 ## Before you start
