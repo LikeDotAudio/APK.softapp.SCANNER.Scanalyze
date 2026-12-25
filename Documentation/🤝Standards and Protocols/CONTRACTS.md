@@ -11,3 +11,7 @@ This repository keeps no runtime contract.
 ## The retired manifest
 `display.json` with id `Scanalyzer_Scan` (at commit `15aa73d`). The Launch Pad walker stops at
 `SCANALYZER.Like.audio`, so nothing read it.
+
+## Audit coverage
+Read in full: `README.md` (the only first-party file).
+Not read: `Documentation/` other than this file.
